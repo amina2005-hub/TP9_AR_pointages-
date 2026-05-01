@@ -1,0 +1,20 @@
+[
+  {
+    "attendance_id": "att-011",
+    "student_id": "S456",
+    "course_id": "CS103",
+    "reason": "too-late",
+    "lateness_s": 7315.0,
+    "watermark": 1748768515.0,
+    "window_end": 1748761200
+  },
+  {
+    "attendance_id": "att-013",
+    "student_id": "S123",
+    "course_id": "CS101",
+    "reason": "too-late",
+    "lateness_s": 3740.0,
+    "watermark": 1748768540.0,
+    "window_end": 1748764800
+  }
+]

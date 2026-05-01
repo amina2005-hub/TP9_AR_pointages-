@@ -1,0 +1,15 @@
+[
+  {"attendance_id":"att-001","student_id":"S123","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:00:05","status":"present","latitude":45.1234,"longitude":-73.5678},
+  {"attendance_id":"att-002","student_id":"S456","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:00:12","status":"present","latitude":45.1235,"longitude":-73.5679},
+  {"attendance_id":"att-003","student_id":"S789","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:00:35","status":"late","latitude":45.1236,"longitude":-73.5680},
+  {"attendance_id":"att-004","student_id":"S123","course_id":"CS102","campus_id":"B","event_time":"2025-06-01T09:00:48","status":"present","latitude":45.2345,"longitude":-73.6789},
+  {"attendance_id":"att-005","student_id":"S456","course_id":"CS102","campus_id":"B","event_time":"2025-06-01T09:01:10","status":"absent","latitude":null,"longitude":null},
+  {"attendance_id":"att-006","student_id":"S789","course_id":"CS102","campus_id":"B","event_time":"2025-06-01T09:01:25","status":"present","latitude":45.2346,"longitude":-73.6790},
+  {"attendance_id":"att-007","student_id":"S123","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:00:15","status":"present","latitude":45.1234,"longitude":-73.5678},
+  {"attendance_id":"att-008","student_id":"S456","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:01:40","status":"present","latitude":45.1235,"longitude":-73.5679},
+  {"attendance_id":"att-009","student_id":"S789","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:00:08","status":"present","latitude":45.1236,"longitude":-73.5680},
+  {"attendance_id":"att-010","student_id":"S123","course_id":"CS103","campus_id":"C","event_time":"2025-06-01T10:02:05","status":"present","latitude":45.3456,"longitude":-73.7890},
+  {"attendance_id":"att-011","student_id":"S456","course_id":"CS103","campus_id":"C","event_time":"2025-06-01T07:55:00","status":"present","latitude":45.3457,"longitude":-73.7891},
+  {"attendance_id":"att-012","student_id":"S789","course_id":"CS103","campus_id":"C","event_time":"2025-06-01T10:02:30","status":"N/A","latitude":null,"longitude":null},
+  {"attendance_id":"att-013","student_id":"S123","course_id":"CS101","campus_id":"A","event_time":"2025-06-01T08:02:55","status":"present","latitude":45.1234,"longitude":-73.5678}
+]

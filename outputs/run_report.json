@@ -1,0 +1,40 @@
+{
+  "pipeline_type": "student_attendance_processing",
+  "events_processed": 13,
+  "windows_flushed": 6,
+  "late_accepted": 3,
+  "dropped_too_late": 2,
+  "duration_seconds": 3.92,
+  "throughput_eps": 3.32,
+  "remaining_state_keys": 0,
+  "summary_by_course": {
+    "CS101": {
+      "windows_count": 4,
+      "avg_attendance_rate": 100.0,
+      "total_present": 5,
+      "total_late": 1,
+      "total_absent": 0
+    },
+    "CS102": {
+      "windows_count": 1,
+      "avg_attendance_rate": 66.67,
+      "total_present": 2,
+      "total_late": 0,
+      "total_absent": 1
+    },
+    "CS103": {
+      "windows_count": 1,
+      "avg_attendance_rate": 100.0,
+      "total_present": 1,
+      "total_late": 0,
+      "total_absent": 0
+    }
+  },
+  "late_events_summary": {
+    "count": 3,
+    "avg_lateness_s": 75.0,
+    "by_course": {
+      "CS101": 3
+    }
+  }
+}

@@ -1,0 +1,31 @@
+2026-04-21 17:07:11,352 [ERROR] attendance-pipeline: Fichier d'événements non trouvé: data/attendance_events.json
+2026-04-21 17:09:01,066 [INFO] attendance-pipeline: Chargé 13 événements de pointage
+2026-04-21 17:09:01,066 [INFO] src.checkpoint: Pas de checkpoint trouvé, démarrage à froid.
+2026-04-21 17:09:01,082 [INFO] src.source: Source: émis att-001 (student=S123, course=CS101)
+2026-04-21 17:09:01,082 [INFO] attendance-pipeline: Pipeline démarré - traitement des pointages étudiants
+2026-04-21 17:09:01,383 [INFO] src.source: Source: émis att-002 (student=S456, course=CS101)
+2026-04-21 17:09:01,685 [INFO] src.source: Source: émis att-003 (student=S789, course=CS101)
+2026-04-21 17:09:01,987 [INFO] src.source: Source: émis att-004 (student=S123, course=CS102)
+2026-04-21 17:09:01,987 [INFO] src.processor: FLUSH window: CS101@A [1748761200]: attendance_rate=100.0%
+2026-04-21 17:09:02,288 [INFO] src.source: Source: émis att-005 (student=S456, course=CS102)
+2026-04-21 17:09:02,589 [INFO] src.source: Source: émis att-006 (student=S789, course=CS102)
+2026-04-21 17:09:02,890 [INFO] src.source: Source: émis att-007 (student=S123, course=CS101)
+2026-04-21 17:09:02,890 [INFO] src.processor: LATE-ACCEPTED att-007 (lateness=75.0s)
+2026-04-21 17:09:02,891 [INFO] src.processor: FLUSH window: CS101@A [1748761200]: attendance_rate=100.0%
+2026-04-21 17:09:03,191 [INFO] src.source: Source: émis att-008 (student=S456, course=CS101)
+2026-04-21 17:09:03,191 [INFO] src.processor: LATE-ACCEPTED att-008 (lateness=75.0s)
+2026-04-21 17:09:03,192 [INFO] src.processor: FLUSH window: CS101@A [1748761200]: attendance_rate=100.0%
+2026-04-21 17:09:03,492 [INFO] src.source: Source: émis att-009 (student=S789, course=CS101)
+2026-04-21 17:09:03,492 [INFO] src.processor: LATE-ACCEPTED att-009 (lateness=75.0s)
+2026-04-21 17:09:03,492 [INFO] src.processor: FLUSH window: CS101@A [1748761200]: attendance_rate=100.0%
+2026-04-21 17:09:03,794 [INFO] src.source: Source: émis att-010 (student=S123, course=CS103)
+2026-04-21 17:09:03,794 [INFO] src.processor: FLUSH window: CS102@B [1748764800]: attendance_rate=66.7%
+2026-04-21 17:09:04,095 [INFO] src.source: Source: émis att-011 (student=S456, course=CS103)
+2026-04-21 17:09:04,095 [WARNING] src.processor: DROPPED att-011 (student=S456, lateness=7315s)
+2026-04-21 17:09:04,396 [INFO] src.source: Source: émis att-012 (student=S789, course=CS103)
+2026-04-21 17:09:04,697 [INFO] src.source: Source: émis att-013 (student=S123, course=CS101)
+2026-04-21 17:09:04,697 [WARNING] src.processor: DROPPED att-013 (student=S123, lateness=3740s)
+2026-04-21 17:09:04,998 [INFO] src.source: Source: flux de pointage terminé (sentinel envoyé)
+2026-04-21 17:09:04,998 [INFO] attendance-pipeline: Sentinel reçu, fin du flux.
+2026-04-21 17:09:04,998 [INFO] attendance-pipeline: Flush final: 1 fenêtres restantes
+2026-04-21 17:09:05,045 [INFO] attendance-pipeline: Pipeline terminé en 3.92s

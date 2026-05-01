@@ -1,0 +1,23 @@
+[
+  {
+    "attendance_id": "att-007",
+    "student_id": "S123",
+    "course_id": "CS101",
+    "reason": "late-accepted",
+    "lateness_s": 75.0
+  },
+  {
+    "attendance_id": "att-008",
+    "student_id": "S456",
+    "course_id": "CS101",
+    "reason": "late-accepted",
+    "lateness_s": 75.0
+  },
+  {
+    "attendance_id": "att-009",
+    "student_id": "S789",
+    "course_id": "CS101",
+    "reason": "late-accepted",
+    "lateness_s": 75.0
+  }
+]
